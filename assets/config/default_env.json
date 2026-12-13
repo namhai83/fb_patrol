@@ -1,0 +1,8 @@
+{
+  "APP_ENV": "staging",
+  "DEFAULT_SYNC_ADAPTER": "supabase_staging",
+  "SUPABASE_URL": "",
+  "SUPABASE_ANON_KEY": "",
+  "DIRECT_SERVER_BASE_URL": "https://patrol-api.internal.vn/api/v1",
+  "MAP_TILE_URL_TEMPLATE": "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+}

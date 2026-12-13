@@ -1,0 +1,78 @@
+name: fiber_patrol
+description: "FiberPatrol — Ứng dụng tuần tra cáp quang Offline-First"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+  # State management & DI (Riverpod 3.x)
+  flutter_riverpod: ^3.0.3
+  riverpod_annotation: ^4.0.0
+
+  # Routing
+  go_router: ^18.0.0
+
+  # Database SQLite Offline-First (Drift WAL)
+  drift: ^2.35.3
+  drift_flutter: ^0.3.0
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  flutter_secure_storage: ^10.2.0
+
+  # Background GPS & Connectivity
+  geolocator: ^14.1.2
+  flutter_foreground_task: ^11.0.2
+  connectivity_plus: '>=7.0.0 <7.3.2'
+
+  # Map & Offline Tile Cache (MIT + Apache-2.0)
+  flutter_map: ^8.3.2
+  latlong2: ^0.10.1
+  flutter_map_cache: ^2.1.2
+  dio_cache_interceptor: ^4.1.0
+  http_cache_file_store: ^3.0.0
+
+  # Route File Parsers
+  file_picker: ^13.4.0
+  xml: ^7.0.1
+  csv: ^8.0.0
+
+  # Camera, Watermark, EXIF
+  camera: ^0.11.3+1
+  image: ^4.13.0
+  native_exif: ^0.8.0
+
+  # Sync, Network & Utilities
+  supabase_flutter: ^2.18.3
+  dio: ^5.8.0
+  crypto: ^3.0.7
+  uuid: ^4.5.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.15.0
+  drift_dev: ^2.35.2
+  riverpod_generator: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/config/default_env.json
+    - assets/icons/
+    - assets/fonts/Roboto-Medium.ttf
+  fonts:
+    - family: RobotoMedium
+      fonts:
+        - asset: assets/fonts/Roboto-Medium.ttf
+          weight: 500
